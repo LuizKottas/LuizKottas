@@ -6,7 +6,7 @@ I use econometrics to study education and other applied economic questions, and 
 
 ## Research
 
-My master’s thesis examined how rainfall relates to performance on Brazil’s national high school exam (ENEM) across 543 municipalities. I used fixed-effects models and robustness checks to assess how sensitive the estimates were to the model specification.
+My master’s thesis examined how rainfall relates to student performance as measured by Brazil’s SAEB assessments across 543 municipalities. I used fixed-effects models and robustness checks to assess how sensitive the estimates were to the model specification.
 
 ## Selected work
 
